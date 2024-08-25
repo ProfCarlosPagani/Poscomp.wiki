@@ -1,10 +1,10 @@
 Welcome to the Poscomp wiki!
 
-Conteúdos
+# Conteúdos
 
-# Matemática
+## # Matemática
 
-## Álgebra Linear
+### ## Álgebra Linear
 ### Sistemas de Equações Lineares: método de eliminação de Gauss para sistemas lineares. 
 ### Espaços vetoriais. Subespaços. Bases. Somas Diretas. 
 ### Introdução à Programação Linear. 
