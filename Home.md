@@ -25,7 +25,7 @@ Operadores Simétricos, Unitários, Ortogonais e Normais.
 O Teorema Espectral.
 Formas Canônicas.
 
-###Probabilidade e Estatística 
+### Probabilidade e Estatística 
 Eventos. 
 Experimentos Aleatórios. 
 Análise Exploratória de Dados. 
