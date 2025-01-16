@@ -5,8 +5,7 @@ Welcome to the Poscomp wiki!
 ## Matemática
 
 ### Álgebra Linear 
-[livro1](https://github.com/ProfCarlosPagani/Poscomp/blob/main/INTRODU%C3%87%C3%83O%20A%20ALGEBRA%20LINEAR.pdf) [livro2](https://github.com/ProfCarlosPagani/Poscomp/blob/main/MIOLO_Algebra_Linear_I_vol1%20pb.pdf) [livro3]
-(https://github.com/ProfCarlosPagani/Poscomp/blob/main/disciplinas/Matematica/INTRODU%C3%87%C3%83O%20A%20ALGEBRA%20LINEAR.pdf)
+[livro1](https://github.com/ProfCarlosPagani/Poscomp/blob/main/disciplinas/Matematica//INTRODU%C3%87%C3%83O%20A%20ALGEBRA%20LINEAR.pdf) [livro2](https://github.com/ProfCarlosPagani/Poscomp/blob/main/disciplinas/Matematica//MIOLO_Algebra_Linear_I_vol1%20pb.pdf) [livro3](https://github.com/ProfCarlosPagani/Poscomp/blob/main/disciplinas/Matematica/INTRODU%C3%87%C3%83O%20A%20ALGEBRA%20LINEAR.pdf)
 
 Sistemas de Equações Lineares: método de eliminação de Gauss para sistemas lineares.
 Espaços vetoriais. Subespaços. Bases. Somas Diretas.
