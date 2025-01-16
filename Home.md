@@ -26,6 +26,9 @@ O Teorema Espectral.
 Formas Canônicas.
 
 ### Probabilidade e Estatística 
+
+[livro1](https://github.com/ProfCarlosPagani/Poscomp/blob/main/Matematica/livro_probabilidade_estatistica_2a_ed.pdf)
+
 Eventos. 
 Experimentos Aleatórios. 
 Análise Exploratória de Dados. 
